@@ -57,7 +57,7 @@ window.IRANSERVER_TLDS = [
   {
     "tld": ".me",
     "register_price": "3,486,000",
-    "renew_price": "7,231,000"
+    "renew_price": "7,236,000"
   },
   {
     "tld": ".xyz",
@@ -246,8 +246,8 @@ window.IRANSERVER_TLDS = [
   },
   {
     "tld": ".bayern",
-    "register_price": "12,543,000",
-    "renew_price": "12,543,000"
+    "register_price": "12,547,000",
+    "renew_price": "12,547,000"
   },
   {
     "tld": ".beauty",
@@ -261,13 +261,13 @@ window.IRANSERVER_TLDS = [
   },
   {
     "tld": ".berlin",
-    "register_price": "20,629,000",
-    "renew_price": "20,629,000"
+    "register_price": "20,633,000",
+    "renew_price": "20,633,000"
   },
   {
     "tld": ".best",
-    "register_price": "7,943,000",
-    "renew_price": "7,943,000"
+    "register_price": "7,947,000",
+    "renew_price": "7,947,000"
   },
   {
     "tld": ".bible",
@@ -501,8 +501,8 @@ window.IRANSERVER_TLDS = [
   },
   {
     "tld": ".co.no",
-    "register_price": "7,865,000",
-    "renew_price": "7,865,000"
+    "register_price": "7,869,000",
+    "renew_price": "7,869,000"
   },
   {
     "tld": ".coach",
@@ -621,8 +621,8 @@ window.IRANSERVER_TLDS = [
   },
   {
     "tld": ".cymru",
-    "register_price": "4,323,000",
-    "renew_price": "4,323,000"
+    "register_price": "4,319,000",
+    "renew_price": "4,319,000"
   },
   {
     "tld": ".cyou",
@@ -1041,8 +1041,8 @@ window.IRANSERVER_TLDS = [
   },
   {
     "tld": ".hamburg",
-    "register_price": "19,079,000",
-    "renew_price": "19,079,000"
+    "register_price": "19,083,000",
+    "renew_price": "19,083,000"
   },
   {
     "tld": ".haus",
@@ -1116,8 +1116,8 @@ window.IRANSERVER_TLDS = [
   },
   {
     "tld": ".hu.net",
-    "register_price": "11,028,000",
-    "renew_price": "11,028,000"
+    "register_price": "11,033,000",
+    "renew_price": "11,033,000"
   },
   {
     "tld": ".icu",
@@ -1296,8 +1296,8 @@ window.IRANSERVER_TLDS = [
   },
   {
     "tld": ".london",
-    "register_price": "12,665,000",
-    "renew_price": "12,665,000"
+    "register_price": "12,652,000",
+    "renew_price": "12,652,000"
   },
   {
     "tld": ".love",
@@ -1451,8 +1451,8 @@ window.IRANSERVER_TLDS = [
   },
   {
     "tld": ".nrw",
-    "register_price": "16,054,000",
-    "renew_price": "16,054,000"
+    "register_price": "16,058,000",
+    "renew_price": "16,058,000"
   },
   {
     "tld": ".observer",
@@ -1701,8 +1701,8 @@ window.IRANSERVER_TLDS = [
   },
   {
     "tld": ".ruhr",
-    "register_price": "9,588,000",
-    "renew_price": "9,588,000"
+    "register_price": "9,592,000",
+    "renew_price": "9,592,000"
   },
   {
     "tld": ".run",
@@ -1711,8 +1711,8 @@ window.IRANSERVER_TLDS = [
   },
   {
     "tld": ".saarland",
-    "register_price": "9,531,000",
-    "renew_price": "9,531,000"
+    "register_price": "9,535,000",
+    "renew_price": "9,535,000"
   },
   {
     "tld": ".sale",
@@ -2081,8 +2081,8 @@ window.IRANSERVER_TLDS = [
   },
   {
     "tld": ".wales",
-    "register_price": "4,323,000",
-    "renew_price": "4,323,000"
+    "register_price": "4,319,000",
+    "renew_price": "4,319,000"
   },
   {
     "tld": ".watch",
@@ -2101,8 +2101,8 @@ window.IRANSERVER_TLDS = [
   },
   {
     "tld": ".wien",
-    "register_price": "16,054,000",
-    "renew_price": "16,054,000"
+    "register_price": "16,058,000",
+    "renew_price": "16,058,000"
   },
   {
     "tld": ".wiki",
